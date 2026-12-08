@@ -1,14 +1,22 @@
 # Function to calculate the square of a number.
 def calc_sqr(a):
-    square = a * a
-    print(square)
-    return square
-calc_sqr(5)
-
+    return a * a
+    
+    
 # Function to calculate the average of three numbers.
 def calc_avg(a,b,c):
     sum = (a+b+c)
-    avg = sum / 3
-    print(avg)
-    return avg 
-calc_avg(98, 97, 95)
+    return sum / 3
+
+# Takes user input
+num = float(input("Enter a number to calculate square: "))
+
+num1 = float(input("Enter first number for average: "))
+num2 = float(input("Enter second number for average: "))
+num3 = float(input("Enter third number for average: "))
+
+square_result = calc_sqr(num)
+average_result = calc_avg(num1, num2, num3)
+
+print("Square of", num, "is:", square_result)
+print("Average of three numbers is:", average_result)
