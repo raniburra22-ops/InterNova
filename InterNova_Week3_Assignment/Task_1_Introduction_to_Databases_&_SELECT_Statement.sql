@@ -1,10 +1,12 @@
 SHOW DATABASES;
-USE sampledb;
+USE flipkart;
 SHOW TABLES;
-DESCRIBE student;
-SELECT * FROM student;
-SELECT sid, sname, age FROM student;
-SELECT sid AS Student_ID,
-sname AS Student_Name,
-age AS Student_age
-FROM student;
+DESCRIBE users;
+DESCRIBE orders;
+DESCRIBE order_details;
+DESCRIBE category;
+SELECT * FROM users;
+SELECT * FROM orders;
+SELECT * FROM category;
+
+
