@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-student = pd.read_csv("InterNova_Week4_Assignnment/Task_1_Statistical_Analysis/student_performance_dataset.csv")
+student = pd.read_csv("InterNova_Week4_Assignnment/Dataset/student_performance_dataset.csv")
 print(student['Marks'].dropna())
 print("Mean :", student["Marks"].mean())
 print("Median :", student["Marks"].median())
