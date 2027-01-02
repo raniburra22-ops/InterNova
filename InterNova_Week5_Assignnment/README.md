@@ -4,13 +4,13 @@ This project was completed as part of the InternNova Week 5 assignment. The obje
 
 Tasks Completed
 
-1.Power BI Introduction & Data Import** – Imported the Flipkart dataset into Power BI.
-2.Data Cleaning & Preparation** – Cleaned and prepared the data using Power Query.
-3.Data Modeling & Relationships** – Created relationships between Users, Orders, Order Details, and Category tables.
-4.DAX Calculations** – Created measures for Total Sales, Total Profit, and Total Orders.
-5.Data Visualization** – Created charts, tables, and KPI cards.
-6.Interactive Dashboard & Filters** – Added Category and State slicers to make the dashboard interactive.
-7.Business Insights & Recommendations** – Analysed sales performance and prepared business recommendations.
+1.Power BI Introduction & Data Import– Imported the Flipkart dataset into Power BI.
+2.Data Cleaning & Preparation – Cleaned and prepared the data using Power Query.
+3.Data Modeling & Relationships – Created relationships between Users, Orders, Order Details, and Category tables.
+4.DAX Calculations – Created measures for Total Sales, Total Profit, and Total Orders.
+5.Data Visualization – Created charts, tables, and KPI cards.
+6.Interactive Dashboard & Filters – Added Category and State slicers to make the dashboard interactive.
+7.Business Insights & Recommendations – Analysed sales performance and prepared business recommendations.
 
 Key Dashboard Metrics
 
